@@ -1,0 +1,25 @@
+<suite name="AutomationExercise Suite">
+
+    <test name="Auth Tests">
+        <classes>
+            <class name="Tests.TC_001"/>
+            <class name="Tests.TC_002"/>
+            <class name="Tests.TC_003"/>
+            <class name="Tests.TC_004"/>
+            <class name="Tests.TC_005"/>
+            <class name="Tests.TC_006"/>
+            <class name="Tests.TC_008"/>
+
+        </classes>
+    </test>
+
+
+    <test name="URL Tests">
+        <classes>
+            <class name="Tests.TC_009"/>
+            <class name="Tests.TC_010"/>
+            <class name="Tests.TC_011"/>
+        </classes>
+    </test>
+
+</suite>
